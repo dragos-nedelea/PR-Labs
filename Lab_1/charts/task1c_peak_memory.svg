@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">
+<text x="350.0" y="36" fill="#f8fafc" font-size="18" font-weight="bold" text-anchor="middle">Task 1c: Peak Memory Usage vs Worker Count</text>
+<line x1="80" y1="390.0" x2="660" y2="390.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="394.0" fill="#94a3b8" font-size="12" text-anchor="end">0</text>
+<line x1="80" y1="324.0" x2="660" y2="324.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="328.0" fill="#94a3b8" font-size="12" text-anchor="end">147</text>
+<line x1="80" y1="258.0" x2="660" y2="258.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="262.0" fill="#94a3b8" font-size="12" text-anchor="end">294</text>
+<line x1="80" y1="192.0" x2="660" y2="192.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="196.0" fill="#94a3b8" font-size="12" text-anchor="end">441</text>
+<line x1="80" y1="126.0" x2="660" y2="126.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="130.0" fill="#94a3b8" font-size="12" text-anchor="end">589</text>
+<line x1="80" y1="60.0" x2="660" y2="60.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="64.0" fill="#94a3b8" font-size="12" text-anchor="end">736</text>
+<line x1="80.0" y1="60" x2="80.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="80.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">1</text>
+<line x1="176.66666666666669" y1="60" x2="176.66666666666669" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="176.66666666666669" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">2</text>
+<line x1="273.33333333333337" y1="60" x2="273.33333333333337" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="273.33333333333337" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">4</text>
+<line x1="370.0" y1="60" x2="370.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="370.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">8</text>
+<line x1="466.6666666666667" y1="60" x2="466.6666666666667" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="466.6666666666667" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">16</text>
+<line x1="563.3333333333334" y1="60" x2="563.3333333333334" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="563.3333333333334" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">32</text>
+<line x1="660.0" y1="60" x2="660.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="660.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">64</text>
+<line x1="80" y1="390" x2="660" y2="390" stroke="#64748b" stroke-width="2"/>
+<line x1="80" y1="60" x2="80" y2="390" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="435" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle">Workers</text>
+<text x="-225.0" y="24" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle" transform="rotate(-90)">Memory (MB)</text>
+<path d="M 80.0 286.0103052740513 L 176.66666666666669 284.50892408484333 L 273.33333333333337 281.73024845108523 L 370.0 181.10633662989827 L 466.6666666666667 274.77459589690375 L 563.3333333333334 275.0434999904933 L 660.0 268.26711683203814" fill="none" stroke="#a855f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80.0" cy="286.0103052740513" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="80.0" y="276.0103052740513" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">232</text>
+<circle cx="176.66666666666669" cy="284.50892408484333" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="176.66666666666669" y="274.50892408484333" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">235</text>
+<circle cx="273.33333333333337" cy="281.73024845108523" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="273.33333333333337" y="271.73024845108523" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">241</text>
+<circle cx="370.0" cy="181.10633662989827" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="370.0" y="171.10633662989827" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">466</text>
+<circle cx="466.6666666666667" cy="274.77459589690375" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="466.6666666666667" y="264.77459589690375" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">257</text>
+<circle cx="563.3333333333334" cy="275.0434999904933" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="563.3333333333334" y="265.0434999904933" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">256</text>
+<circle cx="660.0" cy="268.26711683203814" r="5" fill="#0f172a" stroke="#a855f7" stroke-width="3"/>
+<text x="660.0" y="258.26711683203814" fill="#a855f7" font-size="11" font-weight="bold" text-anchor="middle">271</text>
+<path d="M 80.0 263.09519476533364 L 176.66666666666669 261.86271766971515 L 273.33333333333337 259.38431827379867 L 370.0 103.04347826086956 L 466.6666666666667 254.40511080749994 L 563.3333333333334 252.89476614850565 L 660.0 248.23824359451433" fill="none" stroke="#ec4899" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80.0" cy="263.09519476533364" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="80.0" y="253.09519476533364" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">283</text>
+<circle cx="176.66666666666669" cy="261.86271766971515" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="176.66666666666669" y="251.86271766971515" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">285</text>
+<circle cx="273.33333333333337" cy="259.38431827379867" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="273.33333333333337" y="249.38431827379867" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">291</text>
+<circle cx="370.0" cy="103.04347826086956" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="370.0" y="93.04347826086956" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">640</text>
+<circle cx="466.6666666666667" cy="254.40511080749994" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="466.6666666666667" y="244.40511080749994" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">302</text>
+<circle cx="563.3333333333334" cy="252.89476614850565" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="563.3333333333334" y="242.89476614850565" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">305</text>
+<circle cx="660.0" cy="248.23824359451433" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="3"/>
+<text x="660.0" y="238.23824359451433" fill="#ec4899" font-size="11" font-weight="bold" text-anchor="middle">316</text>
+<rect x="100" y="70" width="14" height="14" fill="#a855f7" rx="3"/>
+<text x="122" y="82" fill="#e2e8f0" font-size="12">Peak Heap</text>
+<rect x="100" y="92" width="14" height="14" fill="#ec4899" rx="3"/>
+<text x="122" y="104" fill="#e2e8f0" font-size="12">Process RSS</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">
+<text x="350.0" y="36" fill="#f8fafc" font-size="18" font-weight="bold" text-anchor="middle">Task 1b: Execution Time Comparison (14 Threads)</text>
+<line x1="80" y1="360.0" x2="660" y2="360.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="364.0" fill="#94a3b8" font-size="12" text-anchor="end">0</text>
+<line x1="80" y1="300.0" x2="660" y2="300.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="304.0" fill="#94a3b8" font-size="12" text-anchor="end">479</text>
+<line x1="80" y1="240.0" x2="660" y2="240.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="244.0" fill="#94a3b8" font-size="12" text-anchor="end">959</text>
+<line x1="80" y1="180.0" x2="660" y2="180.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="184.0" fill="#94a3b8" font-size="12" text-anchor="end">1,438</text>
+<line x1="80" y1="120.0" x2="660" y2="120.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="124.0" fill="#94a3b8" font-size="12" text-anchor="end">1,918</text>
+<line x1="80" y1="60.0" x2="660" y2="60.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="64.0" fill="#94a3b8" font-size="12" text-anchor="end">2,397</text>
+<line x1="80" y1="360" x2="660" y2="360" stroke="#64748b" stroke-width="2"/>
+<line x1="80" y1="60" x2="80" y2="360" stroke="#64748b" stroke-width="2"/>
+<rect x="106.1" y="345.8617453862997" width="63.800000000000004" height="14.138254613700344" fill="#ef4444" rx="4"/>
+<text x="138.0" y="337.8617453862997" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">113 ms</text>
+<text x="138.0" y="380" fill="#cbd5e1" font-size="11" text-anchor="middle">V1 (Run 1)
+Unsync</text>
+<rect x="222.1" y="347.6133875508289" width="63.800000000000004" height="12.386612449171098" fill="#ef4444" rx="4"/>
+<text x="254.0" y="339.6133875508289" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">99 ms</text>
+<text x="254.0" y="380" fill="#cbd5e1" font-size="11" text-anchor="middle">V1 (Run 2)
+Unsync</text>
+<rect x="338.1" y="353.994369721614" width="63.800000000000004" height="6.005630278385987" fill="#ef4444" rx="4"/>
+<text x="370.0" y="345.994369721614" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">48 ms</text>
+<text x="370.0" y="380" fill="#cbd5e1" font-size="11" text-anchor="middle">V1 (Run 3)
+Unsync</text>
+<rect x="454.1" y="99.13043478260869" width="63.800000000000004" height="260.8695652173913" fill="#f97316" rx="4"/>
+<text x="486.0" y="91.13043478260869" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">2,085 ms</text>
+<text x="486.0" y="380" fill="#cbd5e1" font-size="11" text-anchor="middle">V2 (Lock/Mutex)
+Synchronized</text>
+<rect x="570.1" y="355.6208945886769" width="63.800000000000004" height="4.379105411323115" fill="#10b981" rx="4"/>
+<text x="602.0" y="347.6208945886769" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">35 ms</text>
+<text x="602.0" y="380" fill="#cbd5e1" font-size="11" text-anchor="middle">V3 (Per-Thread)
+Local Counters</text>
+<text x="350.0" y="430" fill="#94a3b8" font-size="13" font-weight="600" text-anchor="middle">Synchronization Strategy</text>
+<text x="-210.0" y="24" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle" transform="rotate(-90)">Time (ms)</text>
+</svg>

@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Java / Maven build outputs
+target/
+*.jar
+*.class
+
+# Lab 1 generated large datasets
+Lab_1/numbers.txt
+Lab_1/split_files/
+
+# Lab 2 runtime state
+Lab_2/stock_state.properties
+Lab_2/test_stock.properties
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

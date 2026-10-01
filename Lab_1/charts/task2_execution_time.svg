@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">
+<text x="350.0" y="36" fill="#f8fafc" font-size="18" font-weight="bold" text-anchor="middle">Task 2: Execution Time vs Thread Count (8 Files)</text>
+<line x1="80" y1="390.0" x2="660" y2="390.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="394.0" fill="#94a3b8" font-size="12" text-anchor="end">0</text>
+<line x1="80" y1="324.0" x2="660" y2="324.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="328.0" fill="#94a3b8" font-size="12" text-anchor="end">126</text>
+<line x1="80" y1="258.0" x2="660" y2="258.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="262.0" fill="#94a3b8" font-size="12" text-anchor="end">253</text>
+<line x1="80" y1="192.0" x2="660" y2="192.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="196.0" fill="#94a3b8" font-size="12" text-anchor="end">380</text>
+<line x1="80" y1="126.0" x2="660" y2="126.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="130.0" fill="#94a3b8" font-size="12" text-anchor="end">506</text>
+<line x1="80" y1="60.0" x2="660" y2="60.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="64.0" fill="#94a3b8" font-size="12" text-anchor="end">633</text>
+<line x1="80.0" y1="60" x2="80.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="80.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">1</text>
+<line x1="370.0" y1="60" x2="370.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="370.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">2</text>
+<line x1="660.0" y1="60" x2="660.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="660.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">4</text>
+<line x1="80" y1="390" x2="660" y2="390" stroke="#64748b" stroke-width="2"/>
+<line x1="80" y1="60" x2="80" y2="390" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="435" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle">Threads</text>
+<text x="-225.0" y="24" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle" transform="rotate(-90)">Execution Time (ms)</text>
+<path d="M 80.0 103.04347826086956 L 370.0 247.3029274836266 L 660.0 303.548488913438" fill="none" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80.0" cy="103.04347826086956" r="5" fill="#0f172a" stroke="#3b82f6" stroke-width="3"/>
+<text x="80.0" y="93.04347826086956" fill="#3b82f6" font-size="11" font-weight="bold" text-anchor="middle">551</text>
+<circle cx="370.0" cy="247.3029274836266" r="5" fill="#0f172a" stroke="#3b82f6" stroke-width="3"/>
+<text x="370.0" y="237.3029274836266" fill="#3b82f6" font-size="11" font-weight="bold" text-anchor="middle">274</text>
+<circle cx="660.0" cy="303.548488913438" r="5" fill="#0f172a" stroke="#3b82f6" stroke-width="3"/>
+<text x="660.0" y="293.548488913438" fill="#3b82f6" font-size="11" font-weight="bold" text-anchor="middle">166</text>
+</svg>

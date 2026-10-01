@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">
+<text x="350.0" y="36" fill="#f8fafc" font-size="18" font-weight="bold" text-anchor="middle">Task 2: Parallel Speedup vs Thread Count</text>
+<line x1="80" y1="390.0" x2="660" y2="390.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="394.0" fill="#94a3b8" font-size="12" text-anchor="end">0.0</text>
+<line x1="80" y1="324.0" x2="660" y2="324.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="328.0" fill="#94a3b8" font-size="12" text-anchor="end">0.9</text>
+<line x1="80" y1="258.0" x2="660" y2="258.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="262.0" fill="#94a3b8" font-size="12" text-anchor="end">1.8</text>
+<line x1="80" y1="192.0" x2="660" y2="192.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="196.0" fill="#94a3b8" font-size="12" text-anchor="end">2.8</text>
+<line x1="80" y1="126.0" x2="660" y2="126.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="130.0" fill="#94a3b8" font-size="12" text-anchor="end">3.7</text>
+<line x1="80" y1="60.0" x2="660" y2="60.0" stroke="#334155" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="68" y="64.0" fill="#94a3b8" font-size="12" text-anchor="end">4.6</text>
+<line x1="80.0" y1="60" x2="80.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="80.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">1</text>
+<line x1="370.0" y1="60" x2="370.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="370.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">2</text>
+<line x1="660.0" y1="60" x2="660.0" y2="390" stroke="#1e293b" stroke-width="1"/>
+<text x="660.0" y="414" fill="#94a3b8" font-size="12" text-anchor="middle">4</text>
+<line x1="80" y1="390" x2="660" y2="390" stroke="#64748b" stroke-width="2"/>
+<line x1="80" y1="60" x2="80" y2="390" stroke="#64748b" stroke-width="2"/>
+<text x="350.0" y="435" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle">Threads</text>
+<text x="-225.0" y="24" fill="#cbd5e1" font-size="13" font-weight="600" text-anchor="middle" transform="rotate(-90)">Speedup</text>
+<path d="M 80.0 318.2608695652174 L 370.0 245.73627419866708 L 660.0 151.8779465688842" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80.0" cy="318.2608695652174" r="5" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+<text x="80.0" y="308.2608695652174" fill="#10b981" font-size="11" font-weight="bold" text-anchor="middle">1.00</text>
+<circle cx="370.0" cy="245.73627419866708" r="5" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+<text x="370.0" y="235.73627419866708" fill="#10b981" font-size="11" font-weight="bold" text-anchor="middle">2.01</text>
+<circle cx="660.0" cy="151.8779465688842" r="5" fill="#0f172a" stroke="#10b981" stroke-width="3"/>
+<text x="660.0" y="141.8779465688842" fill="#10b981" font-size="11" font-weight="bold" text-anchor="middle">3.32</text>
+<path d="M 80.0 318.2608695652174 L 370.0 246.52173913043478 L 660.0 103.04347826086956" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80.0" cy="318.2608695652174" r="5" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+<text x="80.0" y="308.2608695652174" fill="#f59e0b" font-size="11" font-weight="bold" text-anchor="middle">1.00</text>
+<circle cx="370.0" cy="246.52173913043478" r="5" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+<text x="370.0" y="236.52173913043478" fill="#f59e0b" font-size="11" font-weight="bold" text-anchor="middle">2.00</text>
+<circle cx="660.0" cy="103.04347826086956" r="5" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+<text x="660.0" y="93.04347826086956" fill="#f59e0b" font-size="11" font-weight="bold" text-anchor="middle">4.00</text>
+<rect x="100" y="70" width="14" height="14" fill="#10b981" rx="3"/>
+<text x="122" y="82" fill="#e2e8f0" font-size="12">Measured Speedup</text>
+<rect x="100" y="92" width="14" height="14" fill="#f59e0b" rx="3"/>
+<text x="122" y="104" fill="#e2e8f0" font-size="12">Linear Ideal</text>
+</svg>
